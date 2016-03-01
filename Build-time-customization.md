@@ -1,5 +1,3 @@
-# Build-time Customization
-
 You can customize RancherOS before building your own binary distribution of the OS. That means, you can call RancherOS <Whatever>OS and use your own version and other stuff.
 
 ## os
