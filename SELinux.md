@@ -31,6 +31,7 @@ By default, RancherOS comes with a policy that contains only the modules needed 
 The SELinux shell includes the source code for the RancherOS policy, but with an extended set of modules. Upon starting the shell for the first time, navigate to the RancherOS policy source and run `make load` to load these additional modules.
 
 ```
+mount -t selinuxfs none /sys/fs/selinux
 cd /usr/src/refpolicy
 make load
 ```
