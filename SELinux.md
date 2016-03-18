@@ -4,10 +4,10 @@ Due to compatibility issues between OverlayFS and SELinux, you must use a custom
 
 ```
 COMPILED_KERNEL_URL=https://github.com/rancher/os-kernel/releases/download/SELinux-4.4.2-rancher/linux-4.4.2-rancher-x86.tar.gz
-DOCKER_BINARY_URL=https://github.com/rancher/docker/releases/download/v1.10.1-selinux/docker-1.10.1
+DOCKER_BINARY_URL=https://github.com/rancher/docker/releases/download/v1.10.3-ros1/docker-1.10.3_amd64
 ```
 
-Add the `--selinux-enabled` flag to both System Docker and User Docker in `os-config.yml`.
+Add the `--selinux-enabled` flag to both System Docker and User Docker in `os-config.tpl.yml`.
 
 ```
 system_docker:
