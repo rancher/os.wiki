@@ -1,1 +1,0 @@
-[How to set up RancherOS CI](https://github.com/rancher/os/wiki/How-to-set-up-RancherOS-CI)
