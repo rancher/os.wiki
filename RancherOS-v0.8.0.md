@@ -1,6 +1,7 @@
 ## Schedule
 
-2017-1-21 - https://github.com/rancher/os/milestones/19
+* rc3 - 2017-1-12 - major change: https://github.com/rancher/os/pull/1456 merged for testing.
+* GA  - 2017-1-21 - https://github.com/rancher/os/milestones/19
 
 ## Release goals
 * early cloud-init
