@@ -4,8 +4,10 @@
 - major change: [#1456](https://github.com/rancher/os/pull/1456) merged for testing.
 - Mainline ZFS service decoupled from Ubuntu console BUILDIT
 - [Linux 4.9.2](https://github.com/rancher/os-kernel/releases/tag/v4.9.2-rancher)
+### rc5, 6, 7, 8
+- fixes for installer and upgrade corner cases
 
-### GA  - 2017-1-21 
+### GA  - 2017-2-3
 - https://github.com/rancher/os/milestones/19
 
 ## Release goals
