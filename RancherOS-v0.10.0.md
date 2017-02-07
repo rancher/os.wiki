@@ -4,6 +4,6 @@
 
 
 ## Release goals
-* SELinux - with Docker 1.13 #45
-* Migrate to multi-arch images
 * Airgap / fat ISO
+* SELinux - with Docker 1.13? #45
+* Migrate to multi-arch images?
