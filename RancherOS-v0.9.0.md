@@ -1,6 +1,6 @@
 ## Schedule
 
-2017-2-31 - https://github.com/rancher/os/milestone/20
+2017-3-8 - https://github.com/rancher/os/milestone/20
 
 
 ## Release goals
