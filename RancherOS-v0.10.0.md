@@ -4,6 +4,6 @@
 
 
 ## Release goals
-* Airgap / fat ISO
+* RancherOS Airgap install & upgrade #1586
 * SELinux - with Docker 1.13? #45
 * Migrate to multi-arch images?
