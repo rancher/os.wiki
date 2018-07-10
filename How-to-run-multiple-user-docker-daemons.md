@@ -20,12 +20,12 @@ UD still runs in the console container, OUD runs on system-docker. Each OUD is a
 ```
                                     RancherOS
 +-------------------------------------------+
-|                                           |
-|  +------UD------+       +--------------+  |
-|  |  console     <---+---- OUD container|  |
+|                 docker.sock               |
+|  +------UD------+   |   +--------------+  |
+|  |  console     ----+---> OUD container|  |
 |  |  container   |   |   +--------------+  |
 |  +--------------+   |   +--------------+  |
-|                     +---- OUD container|  |
+|                     +---> OUD container|  |
 |                         +--------------+  |
 |  +-------------------------------------+  |
 |  |              +--------------+       |  |
