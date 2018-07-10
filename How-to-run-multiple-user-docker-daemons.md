@@ -125,6 +125,7 @@ docker run -e CATTLE_AGENT_IP="172.20.0.2"  --rm --privileged -v /var/run/docker
 
 ## Others
 
+Please submit any RancherOS bugs, issues to [rancher/os](https://github.com/rancher/os/issues), and adding this label `multiple-user-docker` would be very friendly.
 
 
 
