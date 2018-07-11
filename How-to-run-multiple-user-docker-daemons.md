@@ -40,9 +40,9 @@ UD still runs in the console container, OUD runs on system-docker. Each OUD is a
 
 ### Download ISO and install
 
-You can download the ISO here. https://storage.googleapis.com/ros-images/rancheros-mud-1.iso
+Users can download the ISO here. https://storage.googleapis.com/ros-images/rancheros-mud-1.iso
 
-If you want to use it on AWS, you should boot a VM with RancherOS1.4 and upgrade to a new version:
+If users want to use it on AWS, they should boot a VM with RancherOS1.4 and upgrade to a new version:
 
 ```
 ros os upgrade -i niusmallnan/os:mud-1
@@ -50,13 +50,13 @@ ros os upgrade -i niusmallnan/os:mud-1
 
 ### Prepare
 
-You must switch user-docker to 17.12.1 or earlier version.
+Users must switch user-docker to 17.12.1 or earlier version.
 
 ```
 ros engine switch docker-17.12.1-ce
 ```
 
-Otherwise, you may get these error when you create an user-defined network on system-docker. 
+Otherwise, it may get these error when creating an user-defined network on system-docker. 
 
 ```
 Error response from daemon: unable to insert jump to DOCKER-ISOLATION rule in FORWARD chain:  (iptables failed: iptables --wait -I FORWARD -j DOCKER-ISOLATION: iptables v1.6.0: Couldn't find target `DOCKER-ISOLATION'
@@ -90,7 +90,7 @@ disabled volume-nfs
 enabled  dind1
 ```
 
-To make the dind1 service running, you can use:
+To make the dind1 service running, can use:
 
 ```
 ros service up dind1
