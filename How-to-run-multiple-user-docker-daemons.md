@@ -40,12 +40,12 @@ UD still runs in the console container, OUD runs on system-docker. Each OUD is a
 
 ### Download ISO and install
 
-Users can download the ISO here. https://storage.googleapis.com/ros-images/rancheros-mud-1.iso
+Users can download the ISO here. https://storage.googleapis.com/ros-images/rancheros-mud-2.iso
 
 If users want to use it on AWS, they should boot a VM with RancherOS1.4 and upgrade to a new version:
 
 ```
-ros os upgrade -i niusmallnan/os:mud-1
+ros os upgrade -i niusmallnan/os:mud-2
 ```
 
 ### Prepare
