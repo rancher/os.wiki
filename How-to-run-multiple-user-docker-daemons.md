@@ -45,7 +45,7 @@ Users can download the ISO here. https://storage.googleapis.com/ros-images/ranch
 If users want to use it on AWS, they should boot a VM with RancherOS1.4 and upgrade to a new version:
 
 ```
-ros os upgrade -i niusmallnan/os:mud-2
+ros os upgrade -i niusmallnan/os:mud-3
 ```
 
 ### Prepare
