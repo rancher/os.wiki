@@ -173,7 +173,7 @@ As Rancher uses the overlay network by default, only one RancherOS host can be u
 
 ## Others
 
-Please submit any bugs, issues for this feature to [rancher/os](https://github.com/rancher/os/issues), and add this label `multiple-user-docker` would be very friendly.
+Please submit any bugs, issues for this feature to [rancher/os](https://github.com/rancher/os/issues), and add this label `area/oud` would be very friendly.
 
 
 
