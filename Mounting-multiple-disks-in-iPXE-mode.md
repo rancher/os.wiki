@@ -103,7 +103,26 @@ $ ros install -c cloud-config.yaml -d /dev/sda
 ```
 
 
-When the VM starts up again, we can check the user-docker and mount points.
+When the VM starts up again, we can check the output of `ros c export`:
+
+```
+...
+rancher:
+  docker:
+    graph: /mnt/user-docker
+runcmd:
+- - mkdir
+  - -p
+  - /mnt/user-docker
+- - mount
+  - -t
+  - ext4
+  - /dev/sdb
+  - /mnt/user-docker
+...
+```
+
+Also we can check the user-docker and mount points.
 ```
 [root@rancher rancher]# docker info
 ...
