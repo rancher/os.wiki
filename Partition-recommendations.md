@@ -157,6 +157,8 @@ drwxr-xr-x    1 root     root        4.0K Sep 27 03:38 ..
 -rw-r--r--    1 root     root       96.8M Sep 27 03:05 initrd-2f9fc0b
 ```
 
+If you are not using the first partition as a BOOT partition, you need to set BOOT flag via the fdisk tool.
+
 ### Use RANCHER_OEM partition
 
 If you format any partition with the label RANCHER_OEM, ROS will mount this partition to `/usr/share/ros/oem`:
