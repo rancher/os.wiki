@@ -65,13 +65,13 @@ In the system, it is necessary to run a monitor to detect disk usage at all time
 
 ## How to custom partition layout
 
-When users use the default `ros install`, ros will automatically create one partition on the root disk.
+When users use the default `ros install`, ROS will automatically create one partition on the root disk.
 It will be the only partition with the label RANCHER_STATE.
 But sometimes users want to be able to customize the root disk partition to isolate the data.
 
 ### Use RANCHER_STATE partition
 
-As mentioned above, the default mode is that ros will automatically create one partition with the label RANCHER_STATE.
+As mentioned above, the default mode is that ROS will automatically create one partition with the label RANCHER_STATE.
 
 In addition, we can have other partitions, e.g.: two partitions, one is RANCHER_STATE and the other is a normal partition.
 
@@ -170,6 +170,35 @@ If you format any partition with the label RANCHER_OEM, ROS will mount this part
 ```
 
 Currently, this OEM directory is hardcoded and not configurable.
+
+### Use RANCHER_SWAP partition
+
+Suppose you have a partition(`/dev/sda2`) and you want to use it as a SWAP partition:
+
+```
+$ mkswap -L RANCHER_SWAP /dev/sda2
+
+$ blkid
+/dev/sda1: LABEL="RANCHER_STATE" UUID="512f212b-3130-458e-a2d1-1d601c34d4e4" TYPE="ext4" PARTUUID="9fff87e9-01"
+/dev/sda2: LABEL="RANCHER_SWAP" UUID="772b6e76-f89c-458e-931e-10902d78d3e4" TYPE="swap" PARTUUID="9fff87e9-02"
+```
+
+After you install ROS to the disk, you can add the `runcmd` to enable SWAP:
+
+```
+runcmd:
+- swapon -L RANCHER_SWAP
+```
+
+Then check the memory information:
+
+```
+[root@rancher rancher]# free -m
+             total       used       free     shared    buffers     cached
+Mem:          1996        774       1221        237         20        614
+-/+ buffers/cache:        139       1856
+Swap:          487          0        487
+```
 
 ## Reference
 
