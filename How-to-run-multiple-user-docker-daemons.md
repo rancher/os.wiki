@@ -115,6 +115,14 @@ OPTIONS:
     --authorized-keys value
 ```
 
+For `--authorized-keys`, user needs to put the key file in one of the following directories:
+```
+/var/lib/rancher/
+/opt/
+/home/
+```
+
+
 We will generate a random password for each OUD container, which users can see in the container logs. This password is useful when the users do not set the keys.
 
 ```
